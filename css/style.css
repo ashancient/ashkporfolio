@@ -1,8 +1,8 @@
 :root {
   --bg-page: #000000;
-  --bg-surface: #000000;
-  --ink-primary: #4D8703;
-  --ink-muted: #537527;
+  --bg-surface: #404040;
+  --ink-primary: #ED4000;
+  --ink-muted: #82AB00;
   --border-subtle: rgba(29, 27, 24, 0.14);
   --accent: #ED4000;
 }
@@ -78,7 +78,7 @@ body {
 }
 
 .editorial-title {
-  font-family: "Cormorant Garamond", Georgia, serif;
+  font-family: "Almendra Display", Georgia, serif;
   font-size: clamp(2.4rem, 5vw, 3.5rem);
   font-weight: 600;
   letter-spacing: -0.01em;
