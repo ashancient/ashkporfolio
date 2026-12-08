@@ -17,7 +17,7 @@
 body {
   background-color: var(--bg-page);
   color: var(--ink-body);
-  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: "Avenir Next Condensed", -apple-system, BlinkMacSystemFont, sans-serif;
   line-height: 1.6;
   margin: 0;
 }
