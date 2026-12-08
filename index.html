@@ -1,69 +1,73 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ASH K</title>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="stylesheet" href="https://ashancient.github.io/ashkporfolio/css/style.css">
+  <link rel="stylesheet" href="./style.css" />
 </head>
 <body>
+  <div class="layout">
+    <aside class="sidebar" aria-label="Primary navigation">
+      <a class="brand" href="./">ASH K</a>
 
-<nav class="navbar navbar-expand-sm editorial-nav">
-  <div class="container-fluid">
-    <a class="navbar-brand" href="#">ASH K</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
+      <nav class="nav">
+        <ul class="nav-list">
+          <li class="nav-group">
+            <button class="nav-toggle" type="button" aria-expanded="false">
+              art 74
+            </button>
+            <ul class="sub-list">
+              <li><a href="./art-74/piece-1.html">Link</a></li>
+              <li><a href="./art-74/piece-2.html">Another link</a></li>
+              <li><a href="./art-74/piece-3.html">A third link</a></li>
+            </ul>
+          </li>
 
-    <div class="collapse navbar-collapse" id="mainNavbar">
-      <ul class="navbar-nav">
-        <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">art 74</a>
-          <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="#">Link</a></li>
-            <li><a class="dropdown-item" href="#">Another link</a></li>
-            <li><a class="dropdown-item" href="#">A third link</a></li>
-          </ul>
-        </li>
+          <li class="nav-group">
+            <button class="nav-toggle" type="button" aria-expanded="false">
+              pj.5
+            </button>
+            <ul class="sub-list">
+              <li><a href="./pj-5/project-1.html">Link</a></li>
+              <li><a href="./pj-5/project-2.html">Another link</a></li>
+              <li><a href="./pj-5/project-3.html">A third link</a></li>
+            </ul>
+          </li>
 
-        <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">pj.5</a>
-          <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="#">Link</a></li>
-            <li><a class="dropdown-item" href="#">Another link</a></li>
-            <li><a class="dropdown-item" href="#">A third link</a></li>
-          </ul>
-        </li>
+          <li class="nav-group">
+            <button class="nav-toggle" type="button" aria-expanded="false">
+              net art
+            </button>
+            <ul class="sub-list">
+              <li><a href="./net-art/work-1.html">Link</a></li>
+              <li><a href="./net-art/work-2.html">Another link</a></li>
+              <li><a href="./net-art/work-3.html">A third link</a></li>
+            </ul>
+          </li>
 
-        <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">net art</a>
-          <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="#">Link</a></li>
-            <li><a class="dropdown-item" href="#">Another link</a></li>
-            <li><a class="dropdown-item" href="#">A third link</a></li>
-          </ul>
-        </li>
+          <li class="nav-group">
+            <button class="nav-toggle" type="button" aria-expanded="false">
+              extra
+            </button>
+            <ul class="sub-list">
+              <li><a href="./extra/item-1.html">Link</a></li>
+              <li><a href="./extra/item-2.html">Another link</a></li>
+              <li><a href="./extra/item-3.html">A third link</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+    </aside>
 
-        <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">extra</a>
-          <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="#">Link</a></li>
-            <li><a class="dropdown-item" href="#">Another link</a></li>
-            <li><a class="dropdown-item" href="#">A third link</a></li>
-          </ul>
-        </li>
-      </ul>
-    </div>
+    <main class="content">
+      <h1>Home</h1>
+      <p>howdy welcome to my portfolio! you can find/contact me here</p>
+      <p>insta:gag_shirts</p>
+      <p>email:gag.shirtz</p>
+    </main>
   </div>
-</nav>
 
-<main class="container-fluid editorial-main">
-  <h1 class="editorial-title">Home</h1>
-  <p class="editorial-note">howdy welcome to my portfolio! you can find/contact me here</p>
-
-  <p class="editorial-note">insta:gag_shirts</p>
-  <p class="editorial-note">email:gag.shirtz</p>
-</main>
-
+  <script src="./nav.js"></script>
 </body>
 </html>
