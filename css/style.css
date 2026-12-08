@@ -1,0 +1,97 @@
+:root {
+  --bg-page: #faf7f2;
+  --bg-surface: #ffffff;
+  --ink-primary: #1d1b18;
+  --ink-muted: #5c564e;
+  --border-subtle: rgba(29, 27, 24, 0.14);
+  --accent: #2c2824;
+}
+
+body {
+  background-color: var(--bg-page);
+  color: var(--ink-primary);
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Navbar */
+.editorial-nav {
+  background-color: var(--bg-page);
+  border-bottom: 1px solid var(--border-subtle);
+  padding: 0.75rem 1.25rem;
+}
+
+.editorial-nav .navbar-brand {
+  color: var(--ink-primary);
+  font-family: "Almendra Display", Georgia, serif;
+  font-size: 1.6rem;
+  letter-spacing: 0.05em;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.editorial-nav .navbar-brand:hover,
+.editorial-nav .navbar-brand:focus {
+  color: var(--accent);
+}
+
+.editorial-nav .nav-link {
+  color: var(--ink-primary);
+  font-size: 0.95rem;
+  font-weight: 500;
+  padding: 0.4rem 0.75rem;
+}
+
+.editorial-nav .nav-link:hover,
+.editorial-nav .nav-link:focus,
+.editorial-nav .nav-link.show {
+  color: var(--ink-muted);
+}
+
+.editorial-nav .dropdown-menu {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.35rem;
+  box-shadow: 0 8px 24px rgba(29, 27, 24, 0.08);
+  padding: 0.35rem;
+}
+
+.editorial-nav .dropdown-item {
+  border-radius: 0.25rem;
+  color: var(--ink-primary);
+  font-size: 0.9rem;
+  padding: 0.45rem 0.75rem;
+}
+
+.editorial-nav .dropdown-item:hover,
+.editorial-nav .dropdown-item:focus {
+  background-color: var(--bg-page);
+  color: var(--ink-primary);
+}
+
+/* Main Content */
+.editorial-main {
+  max-width: 760px;
+  padding-top: 3rem;
+  padding-bottom: 4rem;
+}
+
+.editorial-title {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(2.4rem, 5vw, 3.5rem);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.15;
+  margin-bottom: 1.25rem;
+}
+
+.editorial-note {
+  color: var(--ink-primary);
+  font-size: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.editorial-note:last-child {
+  margin-bottom: 0;
+}
