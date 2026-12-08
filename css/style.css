@@ -1,10 +1,10 @@
 :root {
-  --bg-page: #faf7f2;
-  --bg-surface: #ffffff;
-  --ink-primary: #1d1b18;
-  --ink-muted: #5c564e;
+  --bg-page: #242222;
+  --bg-surface: #000000;
+  --ink-primary: #4D8703;
+  --ink-muted: #537527;
   --border-subtle: rgba(29, 27, 24, 0.14);
-  --accent: #2c2824;
+  --accent: #ED4000;
 }
 
 body {
